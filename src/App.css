@@ -1,0 +1,40 @@
+.home-page {
+  background-image: url('/images/main.jpg');
+  min-height: 100vh;
+  background-size: cover;
+}
+h1 {
+padding-top: 150px; 
+color: blue;
+font-weight: bolder;
+margin-bottom: 30px;
+
+}
+li {
+  color: white;
+  font-weight: bolder;
+  font-size: larger;
+}
+h2 {
+  color: red;
+}
+p {
+  color: white
+}
+.check {
+  padding-top: 210px;
+ 
+  color: red;
+}
+.nav {
+  margin: 20px;
+  display: flex;
+  justify-content: space-around;
+  
+}
+.welcome {
+  color: blue;
+  font-size: 30px;
+  padding-top: 200px;
+  font-weight: bolder;
+}
